@@ -1,0 +1,456 @@
+{
+  "terms": {
+    "title": "Điều khoản sử dụng",
+    "date": "21/10/2026",
+    "intro": "Min Min là ứng dụng lên kế hoạch đám cưới (gọi là “Min Min” hoặc “chúng tôi”). Khi tạo tài khoản hoặc sử dụng Min Min, bạn đồng ý với các điều khoản dưới đây và với Chính sách riêng tư.",
+    "sections": [
+      {
+        "title": "1. Tài khoản",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Bạn cần từ 18 tuổi trở lên và dùng email của chính mình."
+          },
+          {
+            "type": "bullet",
+            "text": "Bạn giữ bí mật mật khẩu và chịu trách nhiệm về những gì diễn ra trong tài khoản của mình. Nếu nghi tài khoản bị người khác dùng, hãy đổi mật khẩu và báo cho chúng tôi."
+          },
+          {
+            "type": "bullet",
+            "text": "Mỗi tài khoản dành cho một người, không dùng chung."
+          }
+        ]
+      },
+      {
+        "title": "2. Kế hoạch chung",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Người tạo kế hoạch có thể mời thêm người bằng mã mời. Mỗi mã dùng được một lần và hết hạn sau 7 ngày."
+          },
+          {
+            "type": "bullet",
+            "text": "Người được mời xem và sửa được toàn bộ kế hoạch chung. Bạn chỉ nên mời người mình tin tưởng."
+          },
+          {
+            "type": "bullet",
+            "text": "Người tạo kế hoạch có thể mời một người ra; người được mời có thể tự rời kế hoạch."
+          }
+        ]
+      },
+      {
+        "title": "3. Nội dung của bạn",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Những gì bạn nhập vào Min Min là của bạn. Bạn cho phép Min Min lưu trữ và hiển thị nội dung đó cho bạn và những người cùng kế hoạch, chỉ để vận hành ứng dụng."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bạn chịu trách nhiệm về nội dung mình nhập, gồm cả thông tin về khách mời và người thân, và chỉ dùng thông tin đó cho việc tổ chức đám cưới."
+          }
+        ]
+      },
+      {
+        "title": "4. Gợi ý trong app chỉ để tham khảo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Danh sách việc gợi ý, mốc thời gian, nội dung về phong tục và các con số tính toán trong Min Min chỉ mang tính tham khảo. Phong tục mỗi vùng, mỗi gia đình một khác. Bạn nên hỏi thêm ý kiến gia đình và người có kinh nghiệm trước khi quyết định."
+          }
+        ]
+      },
+      {
+        "title": "5. Những việc không được làm",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Dùng Min Min vào việc trái pháp luật hoặc để lưu nội dung xâm phạm quyền của người khác."
+          },
+          {
+            "type": "bullet",
+            "text": "Tìm cách truy cập tài khoản, kế hoạch của người khác, hoặc dò, phá, làm quá tải hệ thống."
+          },
+          {
+            "type": "bullet",
+            "text": "Dùng công cụ tự động để tạo tài khoản hay gửi yêu cầu hàng loạt."
+          },
+          {
+            "type": "bullet",
+            "text": "Sao chép, bán lại hoặc làm sản phẩm khác dựa trên giao diện, nội dung gợi ý của Min Min."
+          }
+        ]
+      },
+      {
+        "title": "6. Phí sử dụng",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Min Min có gói miễn phí Hẹn Ước và gói trả phí Se Duyên. Giá, quyền lợi và giới hạn của từng gói ghi ở trang Gói trong app, bạn xem trước khi mua. Gói Se Duyên trả một lần cho kế hoạch cưới đang mở lúc mua, dùng chung cho mọi người trong kế hoạch, không tự trừ tiền hằng tháng, không hết hạn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trên web, bạn thanh toán bằng chuyển khoản qua mã QR vào tài khoản ngân hàng của Min Min (tài khoản của hộ kinh doanh hoặc của chủ hộ, mã QR tạo qua cổng thanh toán PayOS), nội dung chuyển khoản là mã đơn. Gói được mở trong chốc lát sau khi Min Min nhận được tiền. Nếu chuyển sai số tiền hoặc quên ghi mã đơn, bạn gửi email về hotro@minmin.love để được hỗ trợ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Không hoàn tiền: gói mở xong là dùng được ngay mọi quyền lợi, nên Min Min không hoàn tiền gói đã mua. Bạn dùng thử gói miễn phí Hẹn Ước và xem kỹ trang Gói trước khi mua. Nếu bạn chuyển thừa, chuyển hai lần cho cùng một đơn hoặc chuyển khi kế hoạch đã có gói, Min Min trả lại phần chuyển nhầm vào tài khoản đã chuyển."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mua trong ứng dụng trên iPhone hoặc Android sẽ thanh toán qua App Store hoặc Google Play, theo điều khoản và chính sách hoàn tiền của Apple, Google."
+          }
+        ]
+      },
+      {
+        "title": "7. Thay đổi và tạm ngừng dịch vụ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Min Min có thể thêm, sửa hoặc bỏ tính năng để app tốt hơn. Đôi khi app tạm ngừng để bảo trì. Nếu ngừng hẳn dịch vụ, chúng tôi sẽ báo trước ít nhất 30 ngày để bạn kịp xuất dữ liệu."
+          }
+        ]
+      },
+      {
+        "title": "8. Giới hạn trách nhiệm",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Min Min được cung cấp theo hiện trạng. Chúng tôi cố gắng giữ app chạy ổn định và dữ liệu an toàn, nhưng không thể bảo đảm app không bao giờ lỗi hay gián đoạn. Với thông tin quan trọng (hợp đồng, số tiền đã trả), bạn nên giữ thêm bản riêng, ví dụ bằng nút “Xuất Excel”."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trong phạm vi pháp luật cho phép, Min Min không chịu trách nhiệm với thiệt hại gián tiếp phát sinh từ việc dùng hoặc không dùng được app. Điều này không làm mất các quyền của bạn theo pháp luật về bảo vệ người tiêu dùng."
+          }
+        ]
+      },
+      {
+        "title": "9. Chấm dứt sử dụng",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Bạn có thể ngừng dùng và xoá tài khoản bất cứ lúc nào trong Cài đặt. Min Min có thể khoá tài khoản vi phạm mục 5, và sẽ báo lý do qua email của tài khoản đó."
+          }
+        ]
+      },
+      {
+        "title": "10. Quyền sở hữu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Tên Min Min, biểu tượng con dấu, giao diện và nội dung gợi ý trong app thuộc quyền sở hữu của Min Min. Nội dung bạn nhập vẫn là của bạn."
+          }
+        ]
+      },
+      {
+        "title": "11. Thay đổi điều khoản",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Khi điều khoản thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo. Với thay đổi quan trọng, Min Min sẽ báo trong app trước khi áp dụng. Nếu tiếp tục sử dụng sau đó, bạn được coi là đồng ý với điều khoản mới."
+          }
+        ]
+      },
+      {
+        "title": "12. Luật áp dụng và liên hệ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Điều khoản này áp dụng theo pháp luật Việt Nam. Khi có bất đồng, hai bên ưu tiên thương lượng; nếu không được, tranh chấp sẽ do toà án có thẩm quyền tại Việt Nam giải quyết."
+          },
+          {
+            "type": "paragraph",
+            "text": "Liên hệ: Hộ kinh doanh Min Min Love (Min Min), chủ hộ Nguyễn Minh Đức · Địa chỉ: Số 05 Vũ Giới, phường Kinh Bắc, thành phố Bắc Ninh · Email: hotro@minmin.love"
+          }
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Chính sách riêng tư",
+    "date": "11/11/2026",
+    "intro": "Min Min là ứng dụng giúp các cặp đôi lên kế hoạch đám cưới (gọi là “Min Min” hoặc “chúng tôi”). Chính sách này cho bạn biết Min Min thu những thông tin gì, dùng vào việc gì, ai được xem, lưu ở đâu, bao lâu, và bạn có những quyền gì. Min Min không bán dữ liệu của bạn và không gửi tin nhắn cho khách mời của bạn. Chỉ khi bạn đồng ý cookie tiếp thị và quảng cáo, Min Min mới dùng công cụ đo quảng cáo của Meta (Facebook, Instagram) như mô tả ở mục 2.",
+    "sections": [
+      {
+        "title": "1. Ai chịu trách nhiệm về dữ liệu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Min Min do Hộ kinh doanh Min Min Love vận hành (chủ hộ: ông Nguyễn Minh Đức, địa chỉ Số 05 Vũ Giới, phường Kinh Bắc, thành phố Bắc Ninh). Hộ kinh doanh Min Min Love là bên kiểm soát và xử lý dữ liệu cá nhân của bạn trong Min Min."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mọi câu hỏi, yêu cầu về dữ liệu, bạn gửi về hotro@minmin.love."
+          }
+        ]
+      },
+      {
+        "title": "2. Thông tin Min Min thu thập",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Thông tin tài khoản:"
+          },
+          {
+            "type": "bullet",
+            "text": "Email: để đăng nhập, gửi mã xác nhận và mã đặt lại mật khẩu."
+          },
+          {
+            "type": "bullet",
+            "text": "Mật khẩu: chỉ lưu ở dạng đã mã hoá một chiều, không ai đọc lại được, kể cả chúng tôi."
+          },
+          {
+            "type": "bullet",
+            "text": "Tên bạn tự đặt và vai trò trong đám cưới (cô dâu, chú rể, bố mẹ…)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nội dung kế hoạch do bạn và những người cùng kế hoạch nhập vào:"
+          },
+          {
+            "type": "bullet",
+            "text": "Tên hai bạn, ngày cưới, ngày các lễ, phong tục theo miền, ngân sách, số khách dự kiến."
+          },
+          {
+            "type": "bullet",
+            "text": "Công việc, ghi chú, người phụ trách, hạn làm."
+          },
+          {
+            "type": "bullet",
+            "text": "Chi phí: hạng mục, nhà cung cấp, số tiền, người chi, số tiền đã trả và hạn trả."
+          },
+          {
+            "type": "bullet",
+            "text": "Danh sách khách mời: tên, số điện thoại (nếu bạn nhập), nhóm, khách của ai, số người đi cùng, tình trạng tham dự, bàn, nhu cầu đón."
+          },
+          {
+            "type": "bullet",
+            "text": "Sổ tiền mừng: tên người mừng, số tiền, vàng hoặc quà."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu bạn đăng ký nhận tin Min Min Pro: các tính năng bạn quan tâm và mức giá bạn được xem, để Min Min biết nên làm gì trước và gửi email báo khi Pro ra mắt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nếu bạn mua gói trả phí: email tài khoản, mã đơn, gói, số tiền, thời điểm tạo đơn, lúc bạn báo đã chuyển khoản và lúc Min Min nhận được tiền. Bạn chuyển khoản ngay trong app ngân hàng của mình, Min Min không nhận và không lưu số thẻ, mật khẩu hay mã OTP ngân hàng. Sao kê tài khoản nhận tiền của Min Min có tên, số tài khoản người chuyển do ngân hàng hiện; Min Min chỉ dùng để đối chiếu đơn và trả lại tiền chuyển nhầm."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thông tin kỹ thuật: khi bạn dùng app, máy chủ tự ghi lại địa chỉ IP, loại trình duyệt hoặc thiết bị và thời điểm đăng nhập. Các thông tin này dùng để giữ an toàn cho tài khoản và tìm lỗi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dữ liệu sử dụng: Min Min ghi lại loại thao tác bạn làm trong app (VD “mở app”, “xem tab Chi phí”, “đã thêm khách”, “đánh dấu xong một việc”) kèm loại thiết bị, hệ điều hành, phiên bản app. Các thao tác này gắn với một mã tài khoản ngẫu nhiên, không kèm email, không kèm nội dung bạn gõ (tên khách, số tiền, ghi chú) và không lưu địa chỉ IP. Min Min không quay lại màn hình của bạn. Nếu không muốn gửi, bạn gửi yêu cầu về hotro@minmin.love, Min Min sẽ ngừng ghi nhận và xoá dữ liệu sử dụng của bạn."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cookie đo quảng cáo của Meta (chỉ khi bạn đồng ý nhóm “Tiếp thị và quảng cáo” trên dải cookie ở minmin.love hoặc bản web app.minmin.love): Min Min dùng Meta Pixel và Conversions API của Meta Platforms (công ty sở hữu Facebook, Instagram) để biết quảng cáo nào đưa bạn tới Min Min. Meta nhận: trang bạn xem; các bước “bấm dùng thử”, “tạo tài khoản xong”, “bắt đầu thanh toán”, “đã thanh toán” kèm giá gói; mã cookie của Meta trên trình duyệt; địa chỉ IP và loại trình duyệt của bạn; email tài khoản và mã tài khoản ở dạng đã mã hoá một chiều (băm), để Meta đối chiếu với tài khoản Facebook, Instagram của bạn. Meta không nhận nội dung kế hoạch, thông tin khách mời hay số tiền bạn nhập. Không đồng ý thì không có gì được gửi cho Meta. Thiệp mời Min Min gửi khách của bạn và app trên điện thoại không dùng công cụ này."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ngoài công cụ của Meta nói trên, Min Min không thu vị trí, danh bạ, ảnh, tin nhắn hay bất kỳ dữ liệu nào khác trên máy của bạn, và không dùng công cụ quảng cáo nào khác."
+          }
+        ]
+      },
+      {
+        "title": "3. Thông tin chỉ nằm trên máy của bạn",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Phiên đăng nhập trên điện thoại được cất trong vùng bảo mật của máy (Keychain trên iPhone, Keystore trên Android)."
+          },
+          {
+            "type": "bullet",
+            "text": "Đăng nhập bằng Face ID, Touch ID hoặc vân tay: Min Min không bao giờ nhận được hình khuôn mặt hay dấu vân tay. Việc nhận diện do điện thoại tự làm. Khi bạn bật tính năng này, email và mật khẩu được cất trong vùng bảo mật của máy, chỉ dùng được trên máy đó và chỉ mở ra sau khi máy nhận diện đúng bạn."
+          },
+          {
+            "type": "bullet",
+            "text": "Nhắc việc: lịch nhắc được tạo ngay trên điện thoại, không gửi lên máy chủ."
+          }
+        ]
+      },
+      {
+        "title": "4. Min Min dùng thông tin để làm gì",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Lưu kế hoạch của bạn và đồng bộ giữa các máy, giữa những người cùng kế hoạch."
+          },
+          {
+            "type": "bullet",
+            "text": "Gửi email mã xác nhận, mã đăng nhập, mã đặt lại mật khẩu."
+          },
+          {
+            "type": "bullet",
+            "text": "Giữ an toàn cho tài khoản, chống truy cập trái phép, tìm và sửa lỗi."
+          },
+          {
+            "type": "bullet",
+            "text": "Hiểu tính năng nào được dùng nhiều, bước nào khó dùng, để làm app tốt hơn (từ dữ liệu sử dụng ở mục 2)."
+          },
+          {
+            "type": "bullet",
+            "text": "Xử lý đơn mua gói: đối chiếu tiền chuyển khoản, mở gói, trả lại tiền chuyển nhầm, kê khai thuế."
+          },
+          {
+            "type": "bullet",
+            "text": "Đo hiệu quả quảng cáo của Min Min trên Facebook, Instagram và đưa quảng cáo tới đúng người (chỉ khi bạn chấp nhận cookie, xem mục 2)."
+          },
+          {
+            "type": "bullet",
+            "text": "Trả lời khi bạn liên hệ hỗ trợ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Min Min chỉ xử lý dữ liệu khi bạn đã đồng ý (bằng việc tạo tài khoản và sử dụng app), hoặc khi pháp luật yêu cầu."
+          }
+        ]
+      },
+      {
+        "title": "5. Ai được xem dữ liệu của bạn",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Những người cùng kế hoạch: người bạn mời bằng mã mời được xem và sửa toàn bộ kế hoạch chung. Người tạo kế hoạch có thể mời một người ra bất cứ lúc nào."
+          },
+          {
+            "type": "bullet",
+            "text": "Các nhà cung cấp dịch vụ giúp Min Min chạy được, chỉ được dùng dữ liệu để làm đúng việc đó: Supabase (lưu trữ dữ liệu và đăng nhập), Resend (gửi email mã), Cloudflare (chạy trang web app.minmin.love), PostHog (ghi nhận dữ liệu sử dụng ở mục 2), GitHub (cất bản sao lưu hằng ngày, đã mã hoá, giữ 30 ngày), PayOS (cổng thanh toán: nhận mã đơn và số tiền để tạo mã QR chuyển khoản và báo cho Min Min khi tiền vào; không nhận nội dung kế hoạch của bạn), Meta Platforms (đo quảng cáo, chỉ khi bạn chấp nhận cookie, xem mục 2; Meta cũng dùng dữ liệu này theo chính sách riêng của Meta)."
+          },
+          {
+            "type": "bullet",
+            "text": "Người vận hành Min Min: chỉ xem được email tài khoản, ngày đăng ký, lần đăng nhập gần nhất, gói đang dùng và các con số tổng (số việc, số khách, số khoản chi…) để hỗ trợ bạn, mở gói khi bạn thanh toán và theo dõi tình hình chung. Trang quản trị không hiển thị nội dung bạn nhập (tên kế hoạch, tên khách, số tiền, ghi chú…)."
+          },
+          {
+            "type": "bullet",
+            "text": "Cơ quan nhà nước có thẩm quyền, khi có yêu cầu hợp pháp theo quy định của pháp luật Việt Nam."
+          },
+          {
+            "type": "paragraph",
+            "text": "Máy chủ của các nhà cung cấp trên đặt ở nước ngoài. Khi dùng Min Min, bạn đồng ý để dữ liệu được lưu trữ và xử lý ngoài lãnh thổ Việt Nam. Dữ liệu luôn được mã hoá khi truyền đi."
+          }
+        ]
+      },
+      {
+        "title": "6. Thông tin về người khác mà bạn nhập",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Danh sách khách mời và sổ tiền mừng chứa thông tin của người khác (tên, số điện thoại, số tiền mừng). Bạn chỉ nên nhập những gì cần cho việc tổ chức đám cưới và dùng đúng mục đích đó."
+          },
+          {
+            "type": "paragraph",
+            "text": "Min Min không liên hệ, không gửi tin nhắn, không dùng thông tin khách mời vào bất kỳ việc gì khác. Nếu một người muốn bỏ thông tin của họ khỏi kế hoạch, bạn có thể sửa hoặc xoá ngay trong app."
+          }
+        ]
+      },
+      {
+        "title": "7. Lưu trữ bao lâu",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Dữ liệu được giữ đến khi bạn xoá hoặc xoá tài khoản. Khi bạn xoá tài khoản: kế hoạch chỉ có mình bạn sẽ bị xoá cùng toàn bộ công việc, chi phí, khách mời và tiền mừng; kế hoạch có người khác cùng làm vẫn được giữ cho họ."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thông tin đơn mua gói (email, mã đơn, số tiền, thời điểm) được giữ cả sau khi bạn xoá tài khoản, trong thời hạn pháp luật về kế toán, thuế yêu cầu giữ chứng từ thu tiền, và chỉ dùng để kê khai thuế, giải quyết khiếu nại."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bản sao lưu tự động và nhật ký kỹ thuật có thể còn tồn tại thêm tối đa 30 ngày rồi tự xoá. Dữ liệu sử dụng chỉ gắn với mã tài khoản ngẫu nhiên, nên sau khi tài khoản bị xoá thì không còn liên kết được với bạn."
+          }
+        ]
+      },
+      {
+        "title": "8. Quyền của bạn",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Theo pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền:"
+          },
+          {
+            "type": "bullet",
+            "text": "Được biết dữ liệu của mình được xử lý thế nào (chính là trang này)."
+          },
+          {
+            "type": "bullet",
+            "text": "Xem và sửa dữ liệu: làm trực tiếp trong app."
+          },
+          {
+            "type": "bullet",
+            "text": "Nhận bản sao dữ liệu: dùng nút “Xuất Excel” trên bản web máy tính, hoặc gửi yêu cầu cho chúng tôi."
+          },
+          {
+            "type": "bullet",
+            "text": "Xoá dữ liệu, rút lại sự đồng ý: vào Cài đặt → Xoá tài khoản."
+          },
+          {
+            "type": "bullet",
+            "text": "Ngừng ghi nhận dữ liệu sử dụng: gửi yêu cầu cho chúng tôi (xem mục 2)."
+          },
+          {
+            "type": "bullet",
+            "text": "Rút lại đồng ý cookie quảng cáo: bấm “Cài đặt cookie” ở cuối trang minmin.love, hoặc nút “Đổi lựa chọn cookie” trên trang này (bản web)."
+          },
+          {
+            "type": "bullet",
+            "text": "Yêu cầu hạn chế xử lý, phản đối xử lý, khiếu nại."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bạn gửi yêu cầu về hotro@minmin.love. Chúng tôi trả lời trong vài ngày làm việc và không chậm hơn thời hạn pháp luật quy định. Bạn cũng có quyền khiếu nại tới cơ quan nhà nước có thẩm quyền."
+          }
+        ]
+      },
+      {
+        "title": "9. Bảo vệ dữ liệu",
+        "blocks": [
+          {
+            "type": "bullet",
+            "text": "Mọi kết nối giữa app và máy chủ đều được mã hoá."
+          },
+          {
+            "type": "bullet",
+            "text": "Mật khẩu được mã hoá một chiều."
+          },
+          {
+            "type": "bullet",
+            "text": "Dữ liệu được phân quyền theo từng kế hoạch: chỉ thành viên của kế hoạch mới đọc được."
+          },
+          {
+            "type": "paragraph",
+            "text": "Không hệ thống nào an toàn tuyệt đối. Nếu xảy ra sự cố làm lộ dữ liệu, chúng tôi sẽ báo cho bạn và cơ quan có thẩm quyền theo quy định."
+          }
+        ]
+      },
+      {
+        "title": "10. Độ tuổi sử dụng",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Min Min dành cho người từ 18 tuổi trở lên. Chúng tôi không cố ý thu thập dữ liệu của trẻ em."
+          }
+        ]
+      },
+      {
+        "title": "11. Thay đổi chính sách",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Khi chính sách thay đổi, ngày cập nhật ở đầu trang sẽ đổi theo. Với thay đổi quan trọng (thu thêm loại dữ liệu, thêm bên nhận dữ liệu), Min Min sẽ báo trong app trước khi áp dụng."
+          }
+        ]
+      },
+      {
+        "title": "12. Liên hệ",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Hộ kinh doanh Min Min Love (Min Min), chủ hộ Nguyễn Minh Đức · Địa chỉ: Số 05 Vũ Giới, phường Kinh Bắc, thành phố Bắc Ninh · Email: hotro@minmin.love"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="wax" cx="35%" cy="28%" r="78%">
+      <stop offset="0" stop-color="#a9474d"/>
+      <stop offset=".55" stop-color="#7f2734"/>
+      <stop offset="1" stop-color="#541923"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f5dfad"/><stop offset=".5" stop-color="#c79d5a"/><stop offset="1" stop-color="#f2d99f"/>
+    </linearGradient>
+  </defs>
+  <path d="M120 9 139 18 160 13 174 30 196 35 201 57 219 72 214 94 231 111 221 132 226 154 207 169 203 192 181 199 168 218 145 214 126 231 107 219 85 225 70 207 47 202 40 180 21 166 26 143 10 125 21 105 15 83 33 68 38 46 59 40 72 21 94 26Z" fill="url(#wax)" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="120" cy="120" r="77" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".9"/>
+  <circle cx="120" cy="120" r="69" fill="none" stroke="#f3dca9" stroke-width="1" stroke-dasharray="2 5" opacity=".85"/>
+  <path d="M120 66v108M66 120h108" stroke="url(#gold)" stroke-width="2" opacity=".55"/>
+  <text x="120" y="139" text-anchor="middle" fill="#f4deb0" font-family="Georgia,serif" font-size="51">囍</text>
+</svg>

@@ -1,0 +1,137 @@
+.marketing-theme .section-topless {
+  padding-top: 0;
+}
+
+.marketing-theme .centered {
+  text-align: center;
+}
+
+.marketing-theme .progress-40 {
+  width: 40%;
+}
+
+.marketing-theme .progress-46 {
+  width: 46%;
+}
+
+.marketing-theme .progress-action {
+  margin-top: 18px;
+}
+
+.marketing-theme .count-caption {
+  margin-top: 13px;
+  color: rgba(247, 239, 227, .72);
+  font-size: 11px;
+}
+
+.marketing-theme .preview-phone {
+  width: 350px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.marketing-theme .preview-list,
+.marketing-theme .expense-preview {
+  padding: 0 14px;
+}
+
+.marketing-theme .preview-card {
+  padding: 4px 12px;
+}
+
+.marketing-theme .tag.plum {
+  font-family: var(--body);
+}
+
+.marketing-theme .warn-card {
+  border-color: #ead3ae;
+  background: var(--warnBg);
+}
+
+.marketing-theme .warn-card .eb,
+.marketing-theme .warn-card .money,
+.marketing-theme .warn-card .mut {
+  color: var(--warn);
+}
+
+.marketing-theme .warn-card .row {
+  margin-top: 6px;
+}
+
+.marketing-theme .install-muted {
+  color: var(--muted);
+  font-family: var(--body);
+  font-size: 14px;
+}
+
+.app-theme .auth-wide {
+  width: 100%;
+}
+
+.app-theme .auth-copy {
+  margin: 15px 0;
+}
+
+.app-theme .auth-center {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.app-theme .task-done {
+  color: #91837b;
+  text-decoration: line-through;
+}
+
+.app-theme .count-caption {
+  margin-top: 13px;
+  color: rgba(247, 239, 227, .72);
+  font-size: 11px;
+}
+
+.app-theme .progress-action {
+  margin-top: 18px;
+}
+
+.app-theme .person-details {
+  flex: 1;
+}
+
+.app-theme .family-access {
+  margin-top: 16px;
+}
+
+.app-theme .settings-spacer {
+  height: 12px;
+}
+
+.app-theme .settings-legal {
+  margin-top: 18px;
+}
+
+.app-theme .settings-legal a {
+  color: var(--plum);
+}
+
+@media (max-width: 760px) {
+  .marketing-theme .preview-phone {
+    width: 300px;
+  }
+
+  .app-theme .auth-page {
+    padding: 14px 10px;
+  }
+
+  .app-theme .auth-cover {
+    min-height: calc(100vh - 28px);
+    padding-top: 36px;
+  }
+
+  .app-theme .auth-paper {
+    width: calc(100% - 28px);
+    padding: 26px 20px;
+  }
+
+  .app-theme .sidebar .side-nav a {
+    font-size: 8px;
+  }
+}
